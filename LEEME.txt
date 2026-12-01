@@ -1,0 +1,1 @@
+Publicar el contenido de esta carpeta en un alojamiento HTTPS estático. Abrir el enlace en Safari o Chrome y añadir a pantalla de inicio. Las fotos y mensajes son accesibles a quien tenga acceso al sitio; el bloqueo por fecha no es seguridad. No publicar sin considerar la privacidad de ambos. El video requiere conexión.
